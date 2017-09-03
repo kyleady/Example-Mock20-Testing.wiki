@@ -105,7 +105,13 @@ statHandler(matches, msg, {show: false});
 A flag for whether or not the attribute is a globally unique attribute that should be able to be accessed no matter what is selected. By default this will be `false`.
 
 ````
-var moneyRegex = makeStatHandlerRegex(['Shared Platinum', 'Shared Gold', 'Shared Silver', 'Shared Copper']);
+var moneyRegex = makeStatHandlerRegex([
+  'Shared Platinum',
+  'Shared Gold',
+  'Shared Silver',
+  'Shared Copper'
+]);
+
 CentralInput.addCMD(moneyRegex, function(matches,msg){
   matches[2] = matches[2].trim();
   matches[2] = matches[2].replace(/\s+/, ' ');
@@ -134,7 +140,7 @@ CentralInput.addCMD(hpRegex, function(matches,msg){
 
 If the operator contains a question mark, no edits will be made. The user will be privately informed of the attribute with the modifier.
 
-If the operator contains an equals sign, the attribute will be modified. The user and the GM will be informed of the change. If options["partyStat"] is true, the change will be a public announcement.
+If the operator contains an equals sign, the attribute will be modified. The user and the GM will be informed of the change. If `options.partyStat` is true, the change will be a public announcement.
 
 If you attempt to set a local attribute in the graphic's gmnotes equal to its max value and there is no corresponding attribute on the character sheet, the temporary attribute will be deleted. This effectively resets the temporary attribute.
 
