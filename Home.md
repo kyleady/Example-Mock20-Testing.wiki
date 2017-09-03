@@ -1,0 +1,5 @@
+The wiki details usage instructions for the actual scripts within this project, not usage of Mock20. If you want to learn more about [Mock20](https://github.com/kyleady/Mock20), view its [wiki](https://github.com/kyleady/Mock20/wiki).
+
+* API Commands
+* Classes
+* Functions
