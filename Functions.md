@@ -1,16 +1,15 @@
 The following scripts contain Functions for use in other scripts.
 
-* Announce.js
-* AttributeTable.js
-* AttributeValue.js
-* CentralInput.js
-* DefaultCharacter.js
-* EachCharacter.js
-* GetAttribute.js
-* GetLink.js
-* ModifyAttribute.js
-* NumberModifier.js
-* TitleCase.js
-* TrimToPerfectMatches.js
-* Whisper.js
-* WhoCanViewAttribute.js
+* [Announce.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/Announce.js)
+* [AttributeTable.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/AttributeTable.js)
+* [AttributeValue.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/AttributeValue.js)
+* [CentralInput.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/CentralInput.js)
+* [DefaultCharacter.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/DefaultCharacter.js)
+* [EachCharacter.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/EachCharacter.js)
+* [GetAttribute.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/GetAttribute.js)
+* [GetLink.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/GetLink.js)
+* [ModifyAttribute.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/ModifyAttribute.js)
+* [NumberModifier.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/NumberModifier.js)
+* [TrimToPerfectMatches.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/TrimToPerfectMatches.js)
+* [Whisper.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/Whisper.js)
+* [WhoCanViewAttribute.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/WhoCanViewAttribute.js)
