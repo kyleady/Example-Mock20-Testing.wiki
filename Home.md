@@ -3,3 +3,4 @@ The wiki details usage instructions for the actual scripts within this project, 
 * [API Commands](https://github.com/kyleady/Example-Mock20-Testing/wiki/API-Commands)
 * [Classes](https://github.com/kyleady/Example-Mock20-Testing/wiki/Classes)
 * [Functions](https://github.com/kyleady/Example-Mock20-Testing/wiki/Functions)
+* [Objects](https://github.com/kyleady/Example-Mock20-Testing/wiki/Objects)
