@@ -16,15 +16,15 @@ Regularly throughout this project I have the API warning the user of dangers, or
 
 A common usage is whispering a result to a player and the gm.
 
-Example
+## Examples
 ````
 whisper('The result.', {speakingTo: msg.playerid, gmEcho: true});
 ````
 
 Is the same as  
 
-    sendChat('API', '/w \"' + getObj('player', msg.playerid).get('_displayname') + '\" The result.',
-      null, {noarchive: true});
+    sendChat('API', '/w \"' + getObj('player', msg.playerid).get('_displayname')
+      + '\" The result.', null, {noarchive: true});
     if(!playerIsGM(msg.playerid)) {
       sendChat('API', '/w gm The result.', null, {noarchive: true});
     }
