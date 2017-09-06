@@ -7,7 +7,7 @@ This is an API Command that allows users to view and edit their attributes. Howe
 #### !attr [max] \<attribute name\> \<operator\> [\<modifier sign\>] [\<modifier absolute value\>]
   * `max` will optionally signal that we are working with the maximum of the attribute instead of its current value.
   * `attribute name` is the name of the attribute we are working with.
-  * `operator` is the type of operation we are doing on the attribute. See NumberModifier.js.
+  * `operator` is the type of operation we are doing on the attribute. See [NumberModifier.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/NumberModifier.js).
   * `modifier sign` is the optional sign of the modifier. `+` or `-`.
   * `modifier absolute value` is the positive value of the modifier. It may also be the words current or max.
 
@@ -25,13 +25,13 @@ Allows players to view and edit their attributes by making use of `attributeHand
 
 #### attributeHandler(matches, msg, options)
 
-* `matches` is an array of the matches delivered by CentralInput.js.
-  * `matches[0]` is the same as msg.content, but is not used within this function.
-  * `matches[1]` is whether or not the user is working with the max attribute (if == "max")
-  * `matches[2]` is the exact name of the attribute
-  * `matches[3]` is the text operator (as determined by NumberModifier.js)
-  * `matches[4]` is the sign of the modifier (optional)
-  * `matches[5]` is the absolute value of the modifier. It may also be the word max or current. (optional)
+* `matches` is an array of the matches delivered by [CentralInput.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/CentralInput.js).
+  * `matches[0]` is the same as `msg.content`, but is not used within this function.
+  * `matches[1]` is whether or not the user is working with the max attribute `if matches[1] == 'max'`.
+  * `matches[2]` is the exact name of the attribute.
+  * `matches[3]` is the text operator (as determined by [NumberModifier.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/NumberModifier.js)).
+  * `matches[4]` is the sign of the modifier (optional).
+  * `matches[5]` is the absolute value of the modifier. It may also be the word max or current. (optional).
 * `msg` is the object that came from the event `on("chat:message", function(msg){});`
 * `options` allows for the following
   * `options.show` - a flag for whether or not any results or alerts will be shown. By default this will be `true`.
@@ -51,6 +51,8 @@ var re = makeAttributeHandlerRegex(yourAttributes);
 CentralInput.addCMD(re, function(matches, msg){
   statHandler(matches, msg);
 }, true);
+
+//this would recognize the following API Command: !Int += 10
 ````
 
 #### correctAttributeName()
@@ -134,9 +136,9 @@ CentralInput.addCMD(hpRegex, function(matches,msg){
 
 ## Notes
 
-`statHandler()` uses EachCharacter.js, applying the API Command to each selected character or the player's default character.
+`statHandler()` uses [EachCharacter.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/EachCharacter.js), applying the API Command to each selected character or the player's default character.
 
-`statHandler()` uses AttributeValue.js, enabling local changes on generic characters.
+`statHandler()` uses [AttributeValue.js](https://github.com/kyleady/Example-Mock20-Testing/wiki/AttributeValue.js), enabling local changes on generic characters.
 
 If the operator contains a question mark, no edits will be made. The user will be privately informed of the attribute with the modifier.
 
